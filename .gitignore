@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+venv/
+venv310/
+env/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ML model artifacts & checkpoints
+constitution_qa_model/
+final_model/
+hf_upload_model/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Training logs & caches
+logs/
+runs/
+wandb/
+.mlflow/
+tensorboard/
+.cache/
+huggingface/
+transformers_cache/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+hf_token.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Misc
+*.log
+*.tmp
+*.bak
+
+# Documentation
+docs/
+Model.md
+LIGHTNING_AI_README.md
